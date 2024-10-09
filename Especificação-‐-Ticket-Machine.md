@@ -13,8 +13,8 @@ As estações de trem frequentemente possuem máquinas de venda de bilhetes que 
 | Cliente | Usuário da máquina de vender bilhetes. |
 
 ### 1.2 Diagrama dos Casos de Uso
+![Casos de Uso](https://github.com/amandapollosarlo/Source-Code-Inspection/raw/master/doc/CasosDeUso.jpeg)
 
-*(Diagrama não incluído na especificação fornecida)*
 
 ### 1.3 Especificação dos Casos de Uso
 
