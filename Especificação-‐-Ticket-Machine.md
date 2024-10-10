@@ -1,4 +1,4 @@
-# Especificação ‐ Ticket Machine
+# Ticket Machine
 
 **Autor:** Calebe de Paula Bianchini
 
