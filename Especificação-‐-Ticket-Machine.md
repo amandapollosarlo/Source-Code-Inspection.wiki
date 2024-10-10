@@ -71,13 +71,13 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 | 1. O Cliente solicita impressão do bilhete de transporte. | 2. O Sistema verifica o saldo e emite o bilhete. |
 |               | 3. O sistema informa o saldo atual. Caso de Uso é encerrado. |
 
-**Fluxo de Exceção 1**: 2a. O saldo é insuficiente para emissão do bilhete.
+**Fluxo de Exceção 1**: 2a. O saldo é insuficiente ou exatamente igual ao custo do bilhete.
 
 | Ações do Ator | Ações do Sistema |
 |---------------|------------------|
-|               | 1. O Sistema informa que o saldo é insuficiente. |
-|               | 2. Volta ao passo 3 do Fluxo Principal. |
-
+|               | 1. O Sistema verifica se o saldo é exatamente igual ao custo do bilhete. Se sim, o bilhete é emitido, o saldo é debitado integralmente, e o saldo atual se torna zero. O Caso de Uso é encerrado. |
+|               | 2. Se o saldo for insuficiente, o Sistema informa que o saldo é insuficiente para a emissão do bilhete. |
+|               | 3. Volta ao passo 3 do Fluxo Principal. |
 
 #### 1.3.3 CSU03 – Solicitar troco
 
