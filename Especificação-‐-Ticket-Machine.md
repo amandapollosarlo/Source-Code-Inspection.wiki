@@ -26,7 +26,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 | Atores        | Cliente                     |
 | Sumário       | Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda. |
 | Complexidade  | Médio                       |
-| Regras de Negócio | N/D                     |
+| Regras de Negócio | 1. **Tipos de Notas Aceitas:** Apenas notas de R\$2, R\$5, R\$10, R\$20, R\$50 e R\$100 são aceitas pela máquina.<br>2. **Validação de Integridade:** A máquina rejeita notas que estejam rasgadas, sujas ou danificadas.<br>3. **Quantidade por Transação:** Cada inserção deve conter apenas uma única nota de papel-moeda.<br>4. **Limite de Inserção:** A máquina possui um limite máximo de R\$500 por transação para evitar fraudes e erros operacionais.                     |
 | Pré-condições | N/D                         |
 | Pós-condição  | O valor inserido é adicionado ao saldo total disponível. |
 | Pontos de Inclusão | N/D                    |
