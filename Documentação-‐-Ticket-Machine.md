@@ -104,22 +104,22 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ### 2.1 Diagrama de Classes Principal
 
-(imagem do diagrama)
+![ClassesPrincipal](https://github.com/amandapollosarlo/Source-Code-Inspection/raw/master/doc/d1.jpeg)
 
 ### 2.2 Diagrama de Classes de interação
 
-(imagem do diagrama)
+![Classes Interação](https://github.com/amandapollosarlo/Source-Code-Inspection/raw/master/doc/d2.jpeg)
 
 ### 2.3 Diagrama de Sequência – Inserir dinheiro
 
-(imagem do diagrama)
+![Sequencia1](https://github.com/amandapollosarlo/Source-Code-Inspection/raw/master/doc/d3.jpeg)
 
 ### 2.4 Diagrama de Sequência – Solicitar bilhete
 
-(imagem do diagrama)
+![Sequencia2](https://github.com/amandapollosarlo/Source-Code-Inspection/raw/master/doc/d4.jpeg)
 
 ### 2.5 Diagrama de Sequência – Solicitar troco
 
-(imagem do diagrama)
+![Sequencia3](https://github.com/amandapollosarlo/Source-Code-Inspection/raw/master/doc/d5.jpeg)
 
 *É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.*
