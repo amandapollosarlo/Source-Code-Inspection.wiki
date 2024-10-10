@@ -56,7 +56,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 |---------------|---------------------------|
 | Nome          | Solicitar bilhete         |
 | Atores        | Cliente                   |
-| Sumário       | Um único bilhete de transporte é impresso. |
+| Sumário       | O sistema permite a impressão de um único bilhete de transporte por solicitação. Para múltiplas solicitações de bilhete, o cliente deve concluir cada solicitação antes de iniciar uma nova. |
 | Complexidade  | Fácil                     |
 | Regras de Negócio | N/D                   |
 | Pré-condições | N/D                       |
@@ -77,6 +77,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 |---------------|------------------|
 |               | 1. O Sistema informa que o saldo é insuficiente. |
 |               | 2. Volta ao passo 3 do Fluxo Principal. |
+
 
 #### 1.3.3 CSU03 – Solicitar troco
 
